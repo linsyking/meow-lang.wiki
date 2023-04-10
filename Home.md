@@ -10,4 +10,4 @@ Doing research on string substitution and coding theory.
 
 It's used to build some script system in a video game where many texts needs to be *arranged* and *reused*.
 
-Therefore, generally speaking, I am designing a script language to handle with strings.
+Therefore, briefly speaking, I am designing a script language to handle with strings.
