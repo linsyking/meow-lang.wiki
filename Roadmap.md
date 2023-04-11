@@ -2,4 +2,4 @@
 
 - Variable Length Argument Macro
 - Built-in Multiple Substitution
-- Natural Numbers Support
+- Built-in Natural Numbers Support
